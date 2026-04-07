@@ -1,0 +1,215 @@
+.betania-patmos-in-regular {
+  font-family: "Betania Patmos In", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: #F57799; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+section{
+    background-color: #FFF7CD;
+}
+
+#card-wrapper{
+    width: 1000px;
+}
+
+.card-header{
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(img/5a02bfca18e87004f1ca4395.png);
+    background-size: 100px;
+    margin-bottom: 30px;
+
+    clip-path: polygon(
+        0% 40%,
+        50% 0%,
+        100% 40%,
+        100% 100%, 
+        0% 100%
+    );
+}
+
+h1{
+    margin: 0;
+    font-family: "Betania Patmos In", cursive;
+    font-size: 60px;
+}
+
+.card-picture{
+    position: relative;
+    height: 400px;
+    background-size: cover;
+    background-image: url(img/image-removebg-preview.png);
+}
+
+/* POLAROID */
+.card-picture img{
+    width: 180px;
+    background: white;
+    padding: 10px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+    position: absolute;
+}
+
+.polaroid{
+    position: absolute;
+    background: white;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+}
+
+.foto1{
+    left: 50px;
+    top: 70px;
+    transform: rotate(-15deg);
+}
+
+.foto2{
+    left: 360px;
+    top: 90px;
+    transform: rotate(5deg);
+}
+
+.foto2 img{
+    width: 300px;
+}
+
+.foto3{
+    left: 770px;
+    top: 60px;
+    transform: rotate(12deg);
+}
+
+.polaroid img{
+    display: block;
+}
+
+/* MUSIC */
+.card-music{
+    height: 400px;
+    margin-bottom: 30px;
+    padding: 120px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.card-music-player{
+    position: relative;
+    padding: 100px; /* 🔥 AJUSTADO */
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    overflow: visible;
+}
+
+/* CONTENIDO */
+.music-info{
+    display: flex;
+    border: 3px solid black;
+    padding: 40px;
+    border-radius: 15px;
+    flex-direction: column;
+    font-size: 30px;
+}
+
+/* BORDE */
+.hearts-border{
+  position: absolute;
+  inset: -5px; /* 🔥 ocupa TODO el cuadro */
+  pointer-events: none;
+}
+
+.hearts-border div{
+    position: absolute;
+    background-image: url("img/R.png");
+    background-size: 45px; /* 🔥 CAMBIO */
+}
+
+/* ARRIBA */
+.top{
+  top: 0;
+  left: -65px;
+  width: 100%;
+  height: 50px;
+
+  background-repeat: repeat-x;
+  animation: moverHorizontal 2s linear infinite;
+}
+
+/* ABAJO */
+.bottom{
+  bottom: 0;
+  left: -65px;
+  width: 100%;
+  height: 50px;
+
+  background-repeat: repeat-x;
+  animation: moverHorizontal 2s linear infinite;
+}
+
+/* IZQUIERDA */
+.left{
+  top: 0;
+  left: -110px; /* 🔥 empuja hacia afuera */
+  width: 45px;
+  height: 100%;
+
+  background-repeat: repeat-y;
+  animation: moverVertical 2s linear infinite;
+}
+
+/* DERECHA */
+.right{
+  top: 0;
+  right: 8px; /* 🔥 empuja hacia afuera */
+  width: 45px;
+  height: 100%;
+
+  background-repeat: repeat-y;
+  animation: moverVertical 2s linear infinite;
+}
+/* ANIMACIONES */
+@keyframes moverHorizontal {
+  from{ background-position-x: 0; }
+  to{ background-position-x: 50px; } /* 🔥 CAMBIO */
+}
+
+@keyframes moverVertical {
+  from{ background-position-y: 0; }
+  to{ background-position-y: 50px; } /* 🔥 CAMBIO */
+}
+
+/* PLAYER */
+.player{
+    margin-top: 10px;
+    font-size: 25px;
+    display: flex;
+    gap: 20px;
+}
+
+.progress-bar{
+    margin-top: 10px;
+    width: 200px;
+    height: 5px;
+    background: rgb(22, 207, 183);
+    border-radius: 10px;
+}
+
+.music-speaker img{
+    border-radius: 10px;
+}
+
+img{
+    transform: rotate(10deg);
+}
